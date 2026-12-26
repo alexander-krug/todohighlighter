@@ -1,0 +1,1 @@
+build a VSC extension from scratch that does hightlighing of "TODO:" and "FIXME:" in all file types. 
