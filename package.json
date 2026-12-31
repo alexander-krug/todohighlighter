@@ -1,0 +1,37 @@
+{
+  "name": "minimal-todo-highlight",
+  "displayName": "Minimal TODO Highlight",
+  "description": "Lightweight TODO: and FIXME: highlighting with no runtime dependencies, telemetry or network access.",
+  "version": "1.0.0",
+  "publisher": "AlexanderKrug",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alexander-krug/todohighlighter"
+  },
+  "engines": {
+    "vscode": "^1.57.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "main": "./dist/extension.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "vscode:prepublish": "npm run build",
+    "test": "npm run build && node --test test/*.test.cjs"
+  },
+  "devDependencies": {
+    "@types/node": "12.20.55",
+    "@types/vscode": "1.57.0",
+    "typescript": "7.1.2"
+  }
+}
