@@ -1,5 +1,9 @@
 # Minimal TODO Highlight
 
+Highlight TODO: and FIXME: in any VS Code text editor, including plain text. Only the keyword and colon are styled. The rest of the line stays unchanged.
+
+Available as local installation see below or directly from Visual Studio Code marketplace: https://marketplace.visualstudio.com/items?itemName=AlexanderKrug.minimal-todo-highlight
+
 Highlight **TODO:** and **FIXME:** in any VS Code text editor, including plain text.
 Only the keyword and colon are styled. The rest of the line stays unchanged.
 
